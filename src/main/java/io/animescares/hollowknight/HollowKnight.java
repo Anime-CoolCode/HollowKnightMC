@@ -1,5 +1,6 @@
 package io.animescares.hollowknight;
 
+import io.animescares.hollowknight.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -21,6 +22,8 @@ public class HollowKnight implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
+
+		ModItems.registerModItems();
 		LOGGER.info("Hello Fabric world!");
 	}
 
