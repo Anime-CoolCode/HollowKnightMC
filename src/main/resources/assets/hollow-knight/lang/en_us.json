@@ -1,4 +1,6 @@
 {
   "Item.hollowknight.fluorite"  : "Fluorite",
-  "Item.hollowknight.raw_fluorite"  : "Raw Fluorite"
+  "Item.hollowknight.raw_fluorite"  : "Raw Fluorite",
+  "creativemodtab.hollowknight.fluorite_items": "Fluorite Tutorial Items",
+  "creativemodtab.hollowknight.fluorite_blocks": "Fluorite Tutorial Blocks"
 }

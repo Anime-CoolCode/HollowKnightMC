@@ -1,0 +1,34 @@
+package io.animescares.hollowknight.creativemodetab;
+
+import io.animescares.hollowknight.HollowKnight;
+import io.animescares.hollowknight.item.ModItems;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+
+public class ModCreativeModTab {
+    public static final CreativeModeTab FLUORITE_ITEM_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_items"),
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.FLUORITE))
+                    .title(Component.translatable("creativemodtab.hollowknight.fluorite_items"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.FLUORITE);
+                        output.accept(ModItems.RAW_FLUORITE);
+                    }).build());
+
+    public static final CreativeModeTab FLUORITE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_blocks"),
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.RAW_FLUORITE))
+                    .title(Component.translatable("creativemodtab.hollowknight.fluorite_blocks"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.FLUORITE);
+                    }).build());
+
+    public static void registerModCreativeModeTab(){
+        HollowKnight.LOGGER.info("Registering Creative Mode Tabs for : " + HollowKnight.MOD_ID);
+    }
+}

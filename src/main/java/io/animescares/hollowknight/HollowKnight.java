@@ -1,5 +1,6 @@
 package io.animescares.hollowknight;
 
+import io.animescares.hollowknight.creativemodetab.ModCreativeModTab;
 import io.animescares.hollowknight.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -23,8 +24,9 @@ public class HollowKnight implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-
+		ModCreativeModTab.registerModCreativeModeTab();
 		ModItems.registerModItems();
+
 		LOGGER.info("Hello Fabric world!");
 	}
 
