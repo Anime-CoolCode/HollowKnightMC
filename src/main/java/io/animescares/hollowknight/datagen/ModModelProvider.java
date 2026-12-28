@@ -1,5 +1,6 @@
 package io.animescares.hollowknight.datagen;
 
+import io.animescares.hollowknight.block.ModBlocks;
 import io.animescares.hollowknight.item.ModItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
@@ -16,7 +17,7 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
-
+        blockModelGenerators.createTrivialCube(ModBlocks.FLUORITE_BLOCK);
     }
 
     @Override

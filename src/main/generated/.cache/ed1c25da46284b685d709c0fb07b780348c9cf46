@@ -1,5 +1,8 @@
 // 26.4.1	-999999999-01-01T00:00:00	Hollow Knight/Model Definitions
+6e4d00c238a9f80f75d8cfafd3985eaff49015b1 assets/hollow-knight/blockstates/fluorite_block.json
 293596cbfdcdbccfa531feb4fdd66250de71403d assets/hollow-knight/items/fluorite.json
+9cde23db042cc0d111fef1410c4e735a226f118e assets/hollow-knight/items/fluorite_block.json
 196393d3113488a9e0373f650eb49aaf5fcf03a7 assets/hollow-knight/items/raw_fluorite.json
+2bbd8992b918db13798a8f34a7207835e01ef381 assets/hollow-knight/models/block/fluorite_block.json
 1c58bb977fef1aba40d3bf044db3fd0cca8415e7 assets/hollow-knight/models/item/fluorite.json
 0484b586072ddbe2e8fa4daa6ad25c1fc77470cb assets/hollow-knight/models/item/raw_fluorite.json
