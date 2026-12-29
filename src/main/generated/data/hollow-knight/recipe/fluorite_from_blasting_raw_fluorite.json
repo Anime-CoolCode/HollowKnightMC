@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "fluorite",
+  "ingredient": "hollow-knight:raw_fluorite",
+  "result": {
+    "id": "hollow-knight:fluorite"
+  }
+}

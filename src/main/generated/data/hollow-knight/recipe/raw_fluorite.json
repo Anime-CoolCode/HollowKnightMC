@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "fluorite",
+  "ingredients": [
+    "hollow-knight:raw_fluorite_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "hollow-knight:raw_fluorite"
+  }
+}

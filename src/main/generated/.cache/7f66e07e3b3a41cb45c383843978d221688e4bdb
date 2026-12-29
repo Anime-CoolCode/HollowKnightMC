@@ -1,0 +1,4 @@
+// 26.4.1	-999999999-01-01T00:00:00	Hollow Knight/Tags for minecraft:block
+dc10046aea491b7a92bc3a2ed9e127d0bb47d9e0 data/minecraft/tags/block/mineable/pickaxe.json
+52ff596ed41c9c99ca7586bee7e9c2e3988e1a8c data/minecraft/tags/block/needs_diamond_tool.json
+68c8c4e071eabfe82172a48b65d2b245edc65fdc data/minecraft/tags/block/needs_iron_tool.json

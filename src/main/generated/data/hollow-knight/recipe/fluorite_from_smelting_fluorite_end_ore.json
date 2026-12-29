@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "fluorite",
+  "ingredient": "hollow-knight:fluorite_end_ore",
+  "result": {
+    "id": "hollow-knight:fluorite"
+  }
+}

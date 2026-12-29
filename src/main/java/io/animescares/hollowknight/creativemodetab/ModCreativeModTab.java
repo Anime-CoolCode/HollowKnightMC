@@ -30,6 +30,8 @@ public class ModCreativeModTab {
                         output.accept(ModBlocks.RAW_FLUORITE_BLOCK);
                         output.accept(ModBlocks.FLUORITE_ORE);
                         output.accept(ModBlocks.FLUORITE_DEEPSLATE_ORE);
+                        output.accept(ModBlocks.FLUORITE_END_ORE);
+                        output.accept(ModBlocks.FLUORITE_NETHER_ORE);
                     }).build());
 
     public static void registerModCreativeModeTab(){

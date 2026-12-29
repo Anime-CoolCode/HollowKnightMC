@@ -1,7 +1,6 @@
 package io.animescares.hollowknight.block;
 
 import io.animescares.hollowknight.HollowKnight;
-import net.fabricmc.fabric.impl.datagen.client.SoundTypeBuilderImpl;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -12,13 +11,25 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.sounds.BlockSoundSet;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
 
 public class ModBlocks {
+
+    public static final ResourceKey<Block> FLUORITE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_block"));
+    public static final ResourceKey<Block> RAW_FLUORITE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "raw_fluorite_block"));
+    public static final ResourceKey<Block> FLUORITE_ORE_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_ore"));
+    public static final ResourceKey<Block> FLUORITE_DEEPSLATE_ORE_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_deepslate_ore"));
+    public static final ResourceKey<Block> FLUORITE_END_ORE_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_end_ore"));
+    public static final ResourceKey<Block> FLUORITE_NETHER_ORE_KEY = ResourceKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath(HollowKnight.MOD_ID, "fluorite_nether_ore"));
 
     public static final Block FLUORITE_BLOCK = registerBlock("fluorite_block",
             properties -> new Block(properties.strength(4f)
@@ -30,6 +41,12 @@ public class ModBlocks {
             properties -> new DropExperienceBlock(UniformInt.of(2,5),
                     properties.strength(3f).requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
     public static final Block FLUORITE_DEEPSLATE_ORE = registerBlock("fluorite_deepslate_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(3,5),
+                    properties.strength(4f).requiresCorrectToolForDrops().sound(BlockSoundSets.DEEPSLATE)));
+    public static final Block FLUORITE_END_ORE = registerBlock("fluorite_end_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(3,5),
+                    properties.strength(4f).requiresCorrectToolForDrops().sound(BlockSoundSets.DEEPSLATE)));
+    public static final Block FLUORITE_NETHER_ORE = registerBlock("fluorite_nether_ore",
             properties -> new DropExperienceBlock(UniformInt.of(3,5),
                     properties.strength(4f).requiresCorrectToolForDrops().sound(BlockSoundSets.DEEPSLATE)));
 

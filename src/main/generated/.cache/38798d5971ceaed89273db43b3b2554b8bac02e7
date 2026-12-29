@@ -1,0 +1,7 @@
+// 26.4.1	-999999999-01-01T00:00:00	Hollow Knight/Block Loot Tables
+626e2771436129708c74e2fdcff5e4b82b74c020 data/hollow-knight/loot_table/blocks/fluorite_block.json
+36a8a1d71a2433d1f4c61261c017a213b442f919 data/hollow-knight/loot_table/blocks/fluorite_deepslate_ore.json
+7dcc1e7a72e16d08edde9e122d598e2ce481943a data/hollow-knight/loot_table/blocks/fluorite_end_ore.json
+57bcee6a59815f4e6ad9c43dda63e56924a33257 data/hollow-knight/loot_table/blocks/fluorite_nether_ore.json
+2dea8c44ee1d0bd74b66102c2b50801a6708401e data/hollow-knight/loot_table/blocks/fluorite_ore.json
+6648b33685981bf1a7716c51e20741c8a981a4d0 data/hollow-knight/loot_table/blocks/raw_fluorite_block.json
