@@ -1,8 +1,17 @@
 // 26.4.1	-999999999-01-01T00:00:00	Hollow Knight/Model Definitions
 6e4d00c238a9f80f75d8cfafd3985eaff49015b1 assets/hollow-knight/blockstates/fluorite_block.json
+3319b5fd8bccdf8dbd62a82dad400f0f433d3b28 assets/hollow-knight/blockstates/fluorite_deepslate_ore.json
+afe4c69b40b7823922c62f1e5cd4a69b18168ff5 assets/hollow-knight/blockstates/fluorite_ore.json
+6eaf512f506b62625cef7f5dcb3e0ef2d0211864 assets/hollow-knight/blockstates/raw_fluorite_block.json
 293596cbfdcdbccfa531feb4fdd66250de71403d assets/hollow-knight/items/fluorite.json
 9cde23db042cc0d111fef1410c4e735a226f118e assets/hollow-knight/items/fluorite_block.json
+4662ca56e39eff65de2c0aab993c7dee782b4980 assets/hollow-knight/items/fluorite_deepslate_ore.json
+3d59ea1f0a2603b4bcbd9f5a918be7ad5ff17b9b assets/hollow-knight/items/fluorite_ore.json
 196393d3113488a9e0373f650eb49aaf5fcf03a7 assets/hollow-knight/items/raw_fluorite.json
+5d073f9e77027c930fd76d94f41b50dd4ff0ba0b assets/hollow-knight/items/raw_fluorite_block.json
 2bbd8992b918db13798a8f34a7207835e01ef381 assets/hollow-knight/models/block/fluorite_block.json
+8935dd0955abe75d65e3c9acf21bf209c7500790 assets/hollow-knight/models/block/fluorite_deepslate_ore.json
+fb682ee8e2b1ddfc1c90211284caab9330dfa62a assets/hollow-knight/models/block/fluorite_ore.json
+0dab382e6a93514aef2b4812661c690c05c73361 assets/hollow-knight/models/block/raw_fluorite_block.json
 1c58bb977fef1aba40d3bf044db3fd0cca8415e7 assets/hollow-knight/models/item/fluorite.json
 0484b586072ddbe2e8fa4daa6ad25c1fc77470cb assets/hollow-knight/models/item/raw_fluorite.json

@@ -3,6 +3,9 @@
   "Item.hollowknight.raw_fluorite"  : "Raw Fluorite",
 
   "Blocks.hollowknight.fluorite_block"  : "Block of Fluorite",
+  "Blocks.hollowknight.raw_fluorite_block"  : "Block of Raw Fluorite",
+  "Blocks.hollowknight.fluorite_ore"  : "Fluorite Ore",
+  "Blocks.hollowknight.fluorite_deepslate_ore"  : "Fluorite Deepslate Ore",
 
   "creativemodtab.hollowknight.fluorite_items": "Fluorite Tutorial Items",
   "creativemodtab.hollowknight.fluorite_blocks": "Fluorite Tutorial Blocks"

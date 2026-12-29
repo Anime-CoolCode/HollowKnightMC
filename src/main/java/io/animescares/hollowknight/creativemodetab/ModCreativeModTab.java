@@ -27,6 +27,9 @@ public class ModCreativeModTab {
                     .title(Component.translatable("creativemodtab.hollowknight.fluorite_blocks"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModBlocks.FLUORITE_BLOCK);
+                        output.accept(ModBlocks.RAW_FLUORITE_BLOCK);
+                        output.accept(ModBlocks.FLUORITE_ORE);
+                        output.accept(ModBlocks.FLUORITE_DEEPSLATE_ORE);
                     }).build());
 
     public static void registerModCreativeModeTab(){
